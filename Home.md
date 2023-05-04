@@ -7,4 +7,4 @@ A.) Practice, Practice, Practice.
 B.) Share my skills with prospective employers.
 C.) Connect with people who offer critical feedback and that I can learn from. 
 
-Find me on LinkedIn: https://www.linkedin.com/in/benjamin-byrne/
+If you've got some valuable feedback or would just like to connect please feel free to find me on LinkedIn: https://www.linkedin.com/in/benjamin-byrne/
